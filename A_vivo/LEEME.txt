@@ -1,6 +1,0 @@
-DXN VALLEY - VERSION 4 - OPCION A_vivo
-1) Abrir: doble clic en index.html. Los videos de la capacitacion se reproducen dentro de la pagina cuando el sitio esta publicado (https) o en un servidor local.
-   Si lo abres con doble clic (archivo local), YouTube bloquea el video incrustado; en ese caso se abre en una ventana pequena de YouTube.
-2) Fotos guardadas junto al sitio (opcional): python bajar_fotos.py  -> crea la carpeta img/ (el sitio la usa primero y Drive solo si falta).
-3) Publicar: sube index.html (y la carpeta img/ si la creaste) a tu repositorio/dominio.
-Logo: va incrustado en index.html. Para cambiarlo reemplaza src/logo_uri.txt (fuentes_v4.zip) y ejecuta python build.py dentro de src/.
